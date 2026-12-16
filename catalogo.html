@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de productos | Persianas Paco</title>
+  <meta name="description" content="Persianas, toldos y mosquiteras que instala Persianas Paco, con su disponibilidad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="cabecera-sitio">
+  <div class="contenedor">
+    <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true"></span>Persianas Paco</a>
+    <nav class="navegacion" aria-label="Menú principal">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="catalogo.html" aria-current="page">Catálogo</a>
+      <a href="consejos.html">Consejos</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+    <a class="tel-cabecera" data-tel href="#">Llama: <span data-tel-texto>600 00 00 00</span></a>
+  </div>
+</header>
+
+<main class="contenedor">
+  <div class="intro-pagina">
+    <h1>Catálogo de productos</h1>
+    <p>Todo se fabrica a la medida de tu ventana o tu terraza. Lo que tenemos en stock se instala en pocos días; lo que va bajo pedido tarda un poco más porque se fabrica para ti.</p>
+  </div>
+
+  <div class="filtro-categorias" role="group" aria-label="Filtrar por tipo de producto">
+    <button type="button" data-categoria="todos" aria-pressed="true">Todos</button>
+    <button type="button" data-categoria="persianas" aria-pressed="false">Persianas</button>
+    <button type="button" data-categoria="toldos" aria-pressed="false">Toldos</button>
+    <button type="button" data-categoria="mosquiteras" aria-pressed="false">Mosquiteras</button>
+  </div>
+
+  <section class="categoria-catalogo" id="persianas">
+    <h2><span class="muestra muestra-persianas" aria-hidden="true"></span>Persianas</h2>
+    <ul class="rejilla-productos">
+      <li class="tarjeta-producto">
+        <h3>Persiana de aluminio</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>Lama de aluminio con aislante interior. Ligera, resistente y no se deforma con el sol.</p>
+        <p class="detalle">Colores: blanco, gris, beige y bronce.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Persianas&amp;producto=Persiana%20de%20aluminio#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Persiana de PVC</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>La opción más económica para cambiar una persiana vieja.</p>
+        <p class="detalle">Colores: blanco y beige.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Persianas&amp;producto=Persiana%20de%20PVC#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Motor para persiana</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>Sube y baja la persiana con un interruptor o un mando. Se instala sobre la persiana que ya tienes.</p>
+        <p class="detalle">Con interruptor de pared o mando a distancia.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Persianas&amp;producto=Motor%20para%20persiana#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Persiana de seguridad</h3>
+        <span class="disponibilidad pedido">Bajo pedido</span>
+        <p>Lama de aluminio extrusionado, más gruesa, pensada para bajos y locales.</p>
+        <p class="detalle">Se fabrica a medida.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Persianas&amp;producto=Persiana%20de%20seguridad#contacto">Pedir presupuesto</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="categoria-catalogo" id="toldos">
+    <h2><span class="muestra muestra-toldos" aria-hidden="true"></span>Toldos</h2>
+    <ul class="rejilla-productos">
+      <li class="tarjeta-producto">
+        <h3>Toldo de brazo extensible</h3>
+        <span class="disponibilidad pedido">Bajo pedido</span>
+        <p>Para terrazas y balcones grandes. Los brazos se despliegan sin apoyar en el suelo.</p>
+        <p class="detalle">Lona acrílica, manual o motorizada.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Toldos&amp;producto=Toldo%20de%20brazo%20extensible#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Toldo de punto recto</h3>
+        <span class="disponibilidad pedido">Bajo pedido</span>
+        <p>Para ventanas y balcones pequeños. Baja en vertical y se inclina hacia fuera.</p>
+        <p class="detalle">Lona acrílica o microperforada.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Toldos&amp;producto=Toldo%20de%20punto%20recto#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Lona de recambio</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>Cambiamos la lona de tu toldo y aprovechamos la estructura que ya tienes.</p>
+        <p class="detalle">Más de 30 colores y rayas.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Toldos&amp;producto=Lona%20de%20recambio#contacto">Pedir presupuesto</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="categoria-catalogo" id="mosquiteras">
+    <h2><span class="muestra muestra-mosquiteras" aria-hidden="true"></span>Mosquiteras</h2>
+    <ul class="rejilla-productos">
+      <li class="tarjeta-producto">
+        <h3>Mosquitera enrollable</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>Se recoge en un cajón situado encima de la ventana. Sube y baja como una persiana.</p>
+        <p class="detalle">Para ventanas.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Mosquiteras&amp;producto=Mosquitera%20enrollable#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Mosquitera plisada</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>Se abre hacia un lado y se pliega como un acordeón. Sin escalón en el suelo, ideal para no tropezar.</p>
+        <p class="detalle">Para puertas y ventanales.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Mosquiteras&amp;producto=Mosquitera%20plisada#contacto">Pedir presupuesto</a>
+      </li>
+      <li class="tarjeta-producto">
+        <h3>Mosquitera fija</h3>
+        <span class="disponibilidad">En stock</span>
+        <p>Un marco con malla que encaja en la ventana. La opción más sencilla.</p>
+        <p class="detalle">Para ventanas que no se usan para salir.</p>
+        <a class="btn btn-contorno" href="index.html?servicio=Mosquiteras&amp;producto=Mosquitera%20fija#contacto">Pedir presupuesto</a>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="pie-sitio">
+  <div class="contenedor">
+    <p>© <span class="anio"></span> Persianas Paco. Persianas, toldos y mosquiteras a medida.</p>
+    <p><a data-tel href="#">Llamar</a> o escribir por <a data-whatsapp href="#">WhatsApp</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
