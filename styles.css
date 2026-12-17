@@ -744,3 +744,24 @@ h3 { font-size: 1.25rem; font-weight: 700; }
   html { scroll-behavior: auto; }
   .lona, .sombra { transition: none; }
 }
+
+/* ---------- Guía de mosquiteras (issue #34) ---------- */
+.guia-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem;
+  margin-block: 2rem;
+}
+
+.guia-card {
+  background: var(--blanco);
+  border: 1px solid var(--aluminio);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+}
+
+.guia-card h2 {
+  color: var(--tinta);
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
